@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Шапка сайта */
+header {
+    background: #080808;
+
+    /* Ставит текст в центр */
+    text-align: center;
+    /* Внутренний отступ сверху и снизу 25px, слева и справа 0 */
+    padding: 24px 0;
+}
+
+/* Главная часть */
+main {
+    background: #141415;
+    /* Ставит текст по центру */
+    text-align: center;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 40px;
+    color: #fff;
+
+    /* Отступ сверху 58px */
+    padding-top: 58px;
+}
+
+a {
+    font-weight: 700;
+    font-size: 15px;
+    color: #51acff;
+
+    /* Убираем декорации у текста */
+    text-decoration: none;
+
+    margin-top: 47px;
+    margin-bottom: 21px;
+}
+
+.box_col p{
+font-size: 10px;
+color: #fff;
+}
+
+.number{
+font-weight: 700;
+font-size: 30px;
+color: #fff;
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+
+    gap: 65px;
+}
+
+footer{
+    background: #313131;
+    text-align: center;
+    padding-top: 48px;
+    padding-bottom: 36px;
+}
+footer p{
+font-size: 10px;
+line-height: 180%;
+color: #7d7d7d;
+}
+
+footer img{
+    padding-top: 47px;
+    padding-bottom: 27px;
+
+}
